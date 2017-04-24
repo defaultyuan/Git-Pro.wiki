@@ -276,6 +276,39 @@ lg = log
 ```
 然后试一下`git st`就管用了！
 
-TODO `tag`<br>
+##标签的相关操作
+标签可以针对某一时间点的版本做标记，常用于版本发布
+#####列出标签
+```
+git tag
+```
+#####创建附注标签
+```
+git tag -a v0.0.1-pro -m "pro发版"
+```
+#####切换到标签
+```
+git checkout v0.0.1-pro
+```
+#####查看标签的版本信息
+```
+git show v0.0.1-pro
+```
+#####删除标签
+```
+git tag -d v0.0.1-pro
+```
+#####给指定的commit打标签
+```
+git tag -a v0.0.1-pro 9fbc3dd
+```
+#####将v0.0.1-pro标签提交到git服务器
+```
+git push origin v0.0.1-pro
+```
+#####将本地所有标签一次性提交到git服务器
+```
+git push origin –tags
+```
 
 [微博:DefaultYuan](http://weibo.com/2792951481)

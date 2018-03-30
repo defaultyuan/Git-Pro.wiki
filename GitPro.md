@@ -276,59 +276,58 @@ lg = log
 ```
 然后试一下`git st`就管用了！
 
-##标签的相关操作
+## 标签的相关操作
 标签可以针对某一时间点的版本做标记，常用于版本发布
-#####列出标签
+##### 列出标签
 ```shell
 git tag
 ```
-#####创建附注标签
+##### 创建附注标签
 ```shell
 git tag -a v0.0.1-pro -m "pro发版"
 ```
-#####切换到标签
+##### 切换到标签
 ```shell
 git checkout v0.0.1-pro
 ```
-#####查看标签的版本信息
+##### 查看标签的版本信息
 ```shell
 git show v0.0.1-pro
 ```
-#####删除标签
+##### 删除标签
 ```
 git tag -d v0.0.1-pro
 ```
-#####给指定的commit打标签
+##### 给指定的commit打标签
 ```shell
 git tag -a v0.0.1-pro 9fbc3dd
 ```
-#####将v0.0.1-pro标签提交到git服务器
+##### 将v0.0.1-pro标签提交到git服务器
 ```shell
 git push origin v0.0.1-pro
 ```
-#####将本地所有标签一次性提交到git服务器
+##### 将本地所有标签一次性提交到git服务器
 ```shell
 git push origin –tags
 ```
 
-##找回Git中丢失的Commit
+## 找回Git中丢失的Commit
 
 在使用Git的过程中，有时候会因为一些误操作，比如reset、rebase、merge等,同时自己的Commmit记录也消失了。
 不用慌，我们在Git上做的任何操作都只是在原来之前的操作上做修改，并且会被记录下来保存，也就是说无论你做了什么，对于Git来说都可以进行回滚操作。
 
-#####找回Commit
+##### 找回Commit
 
-######这里以`git reset --hard`为例，如果我们这样操作，提交会消失。
+###### 这里以`git reset --hard`为例，如果我们这样操作，提交会消失。
 
-######这时我们可以使用`reflog`查看一下
+###### 这时我们可以使用`reflog`查看一下
 ```shell
 git reflog
 ```
 
-######此时会出现这样
-```shell
-99abc5a HEAD@{1}: commit: do something
-```shell
+###### 此时会出现这样
+
+`99abc5a HEAD@{1}: commit: do something`
 
 ######我们要找回我们这个`commit`，只需要做如下操作：
 ```shell

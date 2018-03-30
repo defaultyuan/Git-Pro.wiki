@@ -329,12 +329,12 @@ git reflog
 
 `99abc5a HEAD@{1}: commit: do something`
 
-######我们要找回我们这个`commit`，只需要做如下操作：
+###### 我们要找回我们这个`commit`，只需要做如下操作：
 ```shell
 git reset --hard 99abc5a
 ```
 
-######针对不是`git reset --hard`误操作造成的丢失`commit`,我们可以使用`git cherry-pick 99abc5a`来找回代码，核心是我们需要找回丢失的`commit`
+###### 针对不是`git reset --hard`误操作造成的丢失`commit`,我们可以使用`git cherry-pick 99abc5a`来找回代码，核心是我们需要找回丢失的`commit`
 
 
 [微博:DefaultYuan](http://weibo.com/2792951481)

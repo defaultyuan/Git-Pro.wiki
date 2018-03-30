@@ -310,24 +310,33 @@ git push origin v0.0.1-pro
 ```shell
 git push origin –tags
 ```
+
 ##找回Git中丢失的Commit
+
 在使用Git的过程中，有时候会因为一些误操作，比如reset、rebase、merge等,同时自己的Commmit记录也消失了。
 不用慌，我们在Git上做的任何操作都只是在原来之前的操作上做修改，并且会被记录下来保存，也就是说无论你做了什么，对于Git来说都可以进行回滚操作。
-#####将找回Commit
-######这里以`git reset --hard`为例，如果我们这样操作，提交会消失。比如说
+
+#####找回Commit
+
+######这里以`git reset --hard`为例，如果我们这样操作，提交会消失。
+
 ######这时我们可以使用`reflog`查看一下
 ```shell
 git reflog
 ```
+
 ######此时会出现这样
 ```shell
 99abc5a HEAD@{1}: commit: do something
 ...
 ```shell
+
 ######我们要找回我们这个`commit`，只需要做如下操作：
 ```shell
 git reset --hard 99abc5a
 ```
+
 ######针对不是`git reset --hard`误操作造成的丢失`commit`,我们可以使用`git cherry-pick 99abc5a`来找回代码，核心是我们需要找回丢失的`commit`
+
 
 [微博:DefaultYuan](http://weibo.com/2792951481)

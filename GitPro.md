@@ -328,7 +328,6 @@ git reflog
 ######此时会出现这样
 ```shell
 99abc5a HEAD@{1}: commit: do something
-...
 ```shell
 
 ######我们要找回我们这个`commit`，只需要做如下操作：
